@@ -1,0 +1,1018 @@
+[
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "JWTAuthentication",
+        "importPath": "rest_framework_simplejwt.authentication",
+        "description": "rest_framework_simplejwt.authentication",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.authentication",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "decouple",
+        "description": "decouple",
+        "isExtraImport": true,
+        "detail": "decouple",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "login_view",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "refresh_view",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "logout_view",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "register_view",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "me_view",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "update_profile_image",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "admin_users_view",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "admin_approve_user",
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "isExtraImport": true,
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "connection",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "post_save",
+        "importPath": "django.db.models.signals",
+        "description": "django.db.models.signals",
+        "isExtraImport": true,
+        "detail": "django.db.models.signals",
+        "documentation": {}
+    },
+    {
+        "label": "receiver",
+        "importPath": "django.dispatch",
+        "description": "django.dispatch",
+        "isExtraImport": true,
+        "detail": "django.dispatch",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "api_view",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "permission_classes",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "RefreshToken",
+        "importPath": "rest_framework_simplejwt.tokens",
+        "description": "rest_framework_simplejwt.tokens",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.tokens",
+        "documentation": {}
+    },
+    {
+        "label": "authenticate",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "AllowAny",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "Dashboard_BI.asgi",
+        "description": "Dashboard_BI.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "Dashboard_BI.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "CookieJWTAuthentication",
+        "kind": 6,
+        "importPath": "Dashboard_BI.authentication",
+        "description": "Dashboard_BI.authentication",
+        "peekOfCode": "class CookieJWTAuthentication(JWTAuthentication):\n    def authenticate(self, request):\n        raw_token = request.COOKIES.get('access')\n        if raw_token is None:\n            return None\n        validated_token = self.get_validated_token(raw_token)\n        return self.get_user(validated_token), validated_token",
+        "detail": "Dashboard_BI.authentication",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = 'django-insecure-2g=8-bh=brc!4h675nn-r844_43^tf7pzyjd6-out4^mz_t4h_'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "SECRET_KEY = 'django-insecure-2g=8-bh=brc!4h675nn-r844_43^tf7pzyjd6-out4^mz_t4h_'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'rest_framework',\n    'Project_BI',\n    \"corsheaders\",\n    'django.contrib.admin',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'rest_framework',\n    'Project_BI',\n    \"corsheaders\",\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "ALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'rest_framework',\n    'Project_BI',\n    \"corsheaders\",\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    'rest_framework',\n    'Project_BI',\n    \"corsheaders\",\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    \"corsheaders.middleware.CorsMiddleware\",\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CORS_ALLOW_ALL_ORIGINS",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "CORS_ALLOW_ALL_ORIGINS = True\nCORS_ALLOW_CREDENTIALS = True\nCSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n]\nROOT_URLCONF = 'Dashboard_BI.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CORS_ALLOW_CREDENTIALS",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "CORS_ALLOW_CREDENTIALS = True\nCSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n]\nROOT_URLCONF = 'Dashboard_BI.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CSRF_TRUSTED_ORIGINS",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "CSRF_TRUSTED_ORIGINS = [\n    \"http://localhost:3000\",\n]\nROOT_URLCONF = 'Dashboard_BI.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "ROOT_URLCONF = 'Dashboard_BI.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',\n                'django.contrib.messages.context_processors.messages',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "WSGI_APPLICATION = 'Dashboard_BI.wsgi.application'\n# Database\n# https://docs.djangoproject.com/en/6.0/ref/settings/#databases\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.postgresql',\n        'NAME': 'neondb',\n        'USER': 'neondb_owner',\n        'PASSWORD': config('DB_PASSWORD'),\n        'HOST': 'ep-crimson-water-alqj9pvj-pooler.c-3.eu-central-1.aws.neon.tech',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "DATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.postgresql',\n        'NAME': 'neondb',\n        'USER': 'neondb_owner',\n        'PASSWORD': config('DB_PASSWORD'),\n        'HOST': 'ep-crimson-water-alqj9pvj-pooler.c-3.eu-central-1.aws.neon.tech',\n        'PORT': '5432',\n        'OPTIONS': {\n            'sslmode': 'require',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',\n    },",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "LANGUAGE_CODE = 'en-us'\nTIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'Dashboard_BI.authentication.CookieJWTAuthentication',",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "TIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'Dashboard_BI.authentication.CookieJWTAuthentication',\n    ),",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'Dashboard_BI.authentication.CookieJWTAuthentication',\n    ),\n}",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'Dashboard_BI.authentication.CookieJWTAuthentication',\n    ),\n}",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "STATIC_URL = 'static/'\nREST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'Dashboard_BI.authentication.CookieJWTAuthentication',\n    ),\n}",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "REST_FRAMEWORK",
+        "kind": 5,
+        "importPath": "Dashboard_BI.settings",
+        "description": "Dashboard_BI.settings",
+        "peekOfCode": "REST_FRAMEWORK = {\n    'DEFAULT_AUTHENTICATION_CLASSES': (\n        'Dashboard_BI.authentication.CookieJWTAuthentication',\n    ),\n}",
+        "detail": "Dashboard_BI.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "Dashboard_BI.urls",
+        "description": "Dashboard_BI.urls",
+        "peekOfCode": "urlpatterns = [\n    path('admin/', admin.site.urls),\n    path('',include(\"Project_BI.urls\")),\n    path('api/register/', register_view),\n    path('api/login/', login_view),\n    path('api/refresh/', refresh_view),\n    path('api/logout/', logout_view),\n    path('api/me/', me_view),\n    path('api/upload-image/', update_profile_image),\n    path('api/admin/users/', admin_users_view),",
+        "detail": "Dashboard_BI.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "Dashboard_BI.wsgi",
+        "description": "Dashboard_BI.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "Dashboard_BI.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "description": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i",
+        "detail": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "description": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i\ndef _object_keys(value):\n    for key in value:\n        yield key\ndef _is_array(value):",
+        "detail": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "description": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "description": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "Dashboard_Frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "Project_BI.migrations.0001_initial",
+        "description": "Project_BI.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='DimDate',\n            fields=[\n                ('date_id', models.AutoField(primary_key=True, serialize=False)),",
+        "detail": "Project_BI.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "ProjectBiConfig",
+        "kind": 6,
+        "importPath": "Project_BI.apps",
+        "description": "Project_BI.apps",
+        "peekOfCode": "class ProjectBiConfig(AppConfig):\n    name = 'Project_BI'",
+        "detail": "Project_BI.apps",
+        "documentation": {}
+    },
+    {
+        "label": "UserProfile",
+        "kind": 6,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "class UserProfile(models.Model):\n    STATUS_CHOICES = (\n        ('pending', 'Pending'),\n        ('active', 'Active'),\n    )\n    user = models.OneToOneField(User, on_delete=models.CASCADE, related_name='profile')\n    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default='pending')\n    profile_image = models.TextField(blank=True, null=True) # Will store base64 string or URL\n    def __str__(self):\n        return self.user.username",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "DimDate",
+        "kind": 6,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "class DimDate(models.Model):\n    date_id = models.AutoField(primary_key=True)\n    order_date = models.DateField(unique=True)\n    year = models.IntegerField()\n    month = models.IntegerField()\n    quarter = models.IntegerField()\n    class Meta:\n        managed = False\n        db_table = 'dim_date'\n    def __str__(self):",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "DimProduct",
+        "kind": 6,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "class DimProduct(models.Model):\n    product_key = models.AutoField(primary_key=True)\n    product_id = models.IntegerField()\n    product_category = models.CharField(max_length=255)\n    class Meta:\n        managed = False\n        db_table = 'dim_product'\n    def __str__(self):\n        return f\"{self.product_category}\"\n# ✅ Dimension: Region",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "DimRegion",
+        "kind": 6,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "class DimRegion(models.Model):\n    region_key = models.AutoField(primary_key=True)\n    customer_region = models.CharField(max_length=255)\n    class Meta:\n        managed = False\n        db_table = 'dim_region'\n    def __str__(self):\n        return self.customer_region\n# ✅ Dimension: Payment\nclass DimPayment(models.Model):",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "DimPayment",
+        "kind": 6,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "class DimPayment(models.Model):\n    payment_key = models.AutoField(primary_key=True)\n    payment_method = models.CharField(max_length=255)\n    class Meta:\n        managed = False\n        db_table = 'dim_payment'\n    def __str__(self):\n        return self.payment_method\n# ✅ Fact Table\nclass FactSales(models.Model):",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "FactSales",
+        "kind": 6,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "class FactSales(models.Model):\n    sales_key = models.AutoField(primary_key=True)\n    order_id = models.IntegerField()\n    date = models.ForeignKey(\n        DimDate,\n        on_delete=models.DO_NOTHING,\n        db_column='date_id'\n    )\n    product = models.ForeignKey(\n        DimProduct,",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "create_user_profile",
+        "kind": 2,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "def create_user_profile(sender, instance, created, **kwargs):\n    if created:\n        UserProfile.objects.create(user=instance)\n@receiver(post_save, sender=User)\ndef save_user_profile(sender, instance, **kwargs):\n    try:\n        instance.profile.save()\n    except:\n        pass\n# ✅ Dimension: Date",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "save_user_profile",
+        "kind": 2,
+        "importPath": "Project_BI.models",
+        "description": "Project_BI.models",
+        "peekOfCode": "def save_user_profile(sender, instance, **kwargs):\n    try:\n        instance.profile.save()\n    except:\n        pass\n# ✅ Dimension: Date\nclass DimDate(models.Model):\n    date_id = models.AutoField(primary_key=True)\n    order_date = models.DateField(unique=True)\n    year = models.IntegerField()",
+        "detail": "Project_BI.models",
+        "documentation": {}
+    },
+    {
+        "label": "get_monthly_revenue_growth",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_monthly_revenue_growth():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dd.year,\n                dd.month,\n                SUM(fs.total_revenue) AS revenue,\n                SUM(fs.total_revenue) -\n                LAG(SUM(fs.total_revenue)) OVER (ORDER BY dd.year, dd.month)\n                AS growth",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_dashboard_kpis",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_dashboard_kpis():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                SUM(total_revenue) AS total_revenue,\n                COUNT(DISTINCT order_id) AS total_orders,\n                SUM(quantity_sold) AS total_quantity,\n                AVG(discount_percent) AS avg_discount,\n                AVG(rating) AS avg_rating\n            FROM fact_sales;",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_revenue_over_time",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_revenue_over_time():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dd.year,\n                dd.month,\n                SUM(fs.total_revenue) AS revenue\n            FROM fact_sales fs\n            JOIN dim_date dd ON fs.date_id = dd.date_id\n            GROUP BY dd.year, dd.month",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_sales_by_category",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_sales_by_category():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dp.product_category,\n                SUM(fs.total_revenue)\n            FROM fact_sales fs\n            JOIN dim_product dp ON fs.product_key = dp.product_key\n            GROUP BY dp.product_category;\n        \"\"\")",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_revenue_by_region",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_revenue_by_region():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dr.customer_region,\n                SUM(fs.total_revenue)\n            FROM fact_sales fs\n            JOIN dim_region dr ON fs.region_key = dr.region_key\n            GROUP BY dr.customer_region;\n        \"\"\")",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_payment_distribution",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_payment_distribution():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dp.payment_method,\n                COUNT(*) AS count\n            FROM fact_sales fs\n            JOIN dim_payment dp ON fs.payment_key = dp.payment_key\n            GROUP BY dp.payment_method;\n        \"\"\")",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_monthly_growth",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_monthly_growth():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dd.year,\n                dd.month,\n                SUM(fs.total_revenue) AS revenue,\n                SUM(fs.total_revenue) -\n                LAG(SUM(fs.total_revenue)) OVER (ORDER BY dd.year, dd.month)\n                AS growth",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_ranked_categories",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_ranked_categories():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dp.product_category,\n                SUM(fs.total_revenue) AS revenue,\n                RANK() OVER (ORDER BY SUM(fs.total_revenue) DESC) AS rank\n            FROM fact_sales fs\n            JOIN dim_product dp ON fs.product_key = dp.product_key\n            GROUP BY dp.product_category;",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_top_products",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_top_products():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dp.product_id,\n                dp.product_category,\n                SUM(fs.total_revenue) AS revenue,\n                SUM(fs.quantity_sold) AS units\n            FROM fact_sales fs\n            JOIN dim_product dp ON fs.product_key = dp.product_key",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_ranked_regions",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_ranked_regions():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dr.customer_region,\n                SUM(fs.total_revenue) AS revenue,\n                RANK() OVER (ORDER BY SUM(fs.total_revenue) DESC) AS rank\n            FROM fact_sales fs\n            JOIN dim_region dr ON fs.region_key = dr.region_key\n            GROUP BY dr.customer_region;",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_orders",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_orders(limit=10):\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                fs.order_id,\n                dd.order_date,\n                dp.product_category,\n                dr.customer_region,\n                dpay.payment_method,\n                fs.quantity_sold,",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_category_performance",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_category_performance():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dp.product_category,\n                SUM(fs.total_revenue) AS revenue,\n                SUM(fs.quantity_sold) AS units,\n                AVG(fs.discount_percent) AS avg_discount,\n                AVG(fs.rating) AS avg_rating\n            FROM fact_sales fs",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_regional_quarter_performance",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_regional_quarter_performance():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dr.customer_region,\n                dd.quarter,\n                SUM(fs.total_revenue) AS revenue\n            FROM fact_sales fs\n            JOIN dim_region dr ON fs.region_key = dr.region_key\n            JOIN dim_date dd ON fs.date_id = dd.date_id",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_recent_daily_units",
+        "kind": 2,
+        "importPath": "Project_BI.services",
+        "description": "Project_BI.services",
+        "peekOfCode": "def get_recent_daily_units():\n    with connection.cursor() as cursor:\n        cursor.execute(\"\"\"\n            SELECT \n                dd.order_date,\n                SUM(fs.quantity_sold) AS units,\n                SUM(fs.total_revenue) AS revenue\n            FROM fact_sales fs\n            JOIN dim_date dd ON fs.date_id = dd.date_id\n            GROUP BY dd.order_date",
+        "detail": "Project_BI.services",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "Project_BI.urls",
+        "description": "Project_BI.urls",
+        "peekOfCode": "urlpatterns = [\n    path('monthly-revenue-growth/',monthly_revenue_growth_view),\n    # Dashboard\n    path('dashboard/kpis/', dashboard_kpis_view),\n    path('dashboard/revenue-time/', revenue_over_time_view),\n    path('dashboard/sales-category/', sales_by_category_view),\n    path('dashboard/revenue-region/', revenue_by_region_view),\n    path('dashboard/payment-distribution/', payment_distribution_view),\n    path('dashboard/revenue-over-time/', revenue_over_time_view),\n    # Analytics",
+        "detail": "Project_BI.urls",
+        "documentation": {}
+    },
+    {
+        "label": "register_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def register_view(request):\n    username = request.data.get(\"username\")\n    email = request.data.get(\"email\")\n    password = request.data.get(\"password\")\n    if not username or not email or not password:\n        return Response(\n            {\"error\": \"All fields are required\"},\n            status=status.HTTP_400_BAD_REQUEST\n        )\n    if User.objects.filter(username=username).exists():",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "login_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def login_view(request):\n    username = request.data.get(\"username\")\n    password = request.data.get(\"password\")\n    user = authenticate(username=username, password=password)\n    if user is None:\n        return Response(\n            {\"error\": \"Invalid credentials\"},\n            status=status.HTTP_401_UNAUTHORIZED\n        )\n    refresh = RefreshToken.for_user(user)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "refresh_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def refresh_view(request):\n    refresh_token = request.COOKIES.get(\"refresh\")\n    if refresh_token is None:\n        return Response({\"error\": \"No refresh token\"}, status=401)\n    try:\n        refresh = RefreshToken(refresh_token)\n        access_token = str(refresh.access_token)\n        response = Response({\"message\": \"Token refreshed\"})\n        response.set_cookie(\n            key=\"access\",",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "logout_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def logout_view(request):\n    response = Response({\"message\": \"Logged out\"})\n    response.delete_cookie(\"access\")\n    response.delete_cookie(\"refresh\")\n    return response\n@api_view(['GET'])\ndef me_view(request):\n    user = request.user\n    if not user.is_authenticated:\n        return Response({\"error\": \"Not authenticated\"}, status=401)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "me_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def me_view(request):\n    user = request.user\n    if not user.is_authenticated:\n        return Response({\"error\": \"Not authenticated\"}, status=401)\n    return Response({\n        \"user\": {\n            \"id\": user.id,\n            \"username\": user.username,\n            \"email\": user.email,\n            \"status\": user.profile.status if hasattr(user, 'profile') else \"active\",",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "update_profile_image",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def update_profile_image(request):\n    user = request.user\n    if not user.is_authenticated:\n        return Response({\"error\": \"Not authenticated\"}, status=401)\n    image_data = request.data.get('profile_image')\n    if hasattr(user, 'profile'):\n        user.profile.profile_image = image_data\n        user.profile.save()\n    return Response({\"message\": \"Profile updated\", \"profile_image\": image_data})\n@api_view(['GET'])",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "admin_users_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def admin_users_view(request):\n    user = request.user\n    if not user.is_authenticated or not user.is_staff:\n        return Response({\"error\": \"Admin access required\"}, status=403)\n    users = User.objects.select_related('profile').all().order_by('-date_joined')\n    user_data = []\n    for u in users:\n        user_data.append({\n            \"id\": u.id,\n            \"username\": u.username,",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "admin_approve_user",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def admin_approve_user(request, user_id):\n    user = request.user\n    if not user.is_authenticated or not user.is_staff:\n        return Response({\"error\": \"Admin access required\"}, status=403)\n    try:\n        target_user = User.objects.get(id=user_id)\n        if hasattr(target_user, 'profile'):\n            target_user.profile.status = 'active'\n            target_user.profile.save()\n        return Response({\"message\": \"User approved successfully\", \"status\": \"active\"})",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "monthly_revenue_growth_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def monthly_revenue_growth_view(request):\n    data = get_monthly_revenue_growth()\n    return Response(data)\n@api_view(['GET'])\ndef dashboard_kpis_view(request):\n    return Response(get_dashboard_kpis())\n@api_view(['GET'])\ndef revenue_over_time_view(request):\n    data = get_revenue_over_time()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "dashboard_kpis_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def dashboard_kpis_view(request):\n    return Response(get_dashboard_kpis())\n@api_view(['GET'])\ndef revenue_over_time_view(request):\n    data = get_revenue_over_time()\n    return Response(data)\n@api_view(['GET'])\ndef sales_by_category_view(request):\n    data = get_sales_by_category()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "revenue_over_time_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def revenue_over_time_view(request):\n    data = get_revenue_over_time()\n    return Response(data)\n@api_view(['GET'])\ndef sales_by_category_view(request):\n    data = get_sales_by_category()\n    return Response(data)\n@api_view(['GET'])\ndef revenue_by_region_view(request):\n    data = get_revenue_by_region()",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "sales_by_category_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def sales_by_category_view(request):\n    data = get_sales_by_category()\n    return Response(data)\n@api_view(['GET'])\ndef revenue_by_region_view(request):\n    data = get_revenue_by_region()\n    return Response(data)\n@api_view(['GET'])\ndef payment_distribution_view(request):\n    data = get_payment_distribution()",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "revenue_by_region_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def revenue_by_region_view(request):\n    data = get_revenue_by_region()\n    return Response(data)\n@api_view(['GET'])\ndef payment_distribution_view(request):\n    data = get_payment_distribution()\n    return Response(data)\n# =========================\n# ✅ ANALYTICS PAGE\n# =========================",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "payment_distribution_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def payment_distribution_view(request):\n    data = get_payment_distribution()\n    return Response(data)\n# =========================\n# ✅ ANALYTICS PAGE\n# =========================\n@api_view(['GET'])\ndef monthly_growth_view(request):\n    data = get_monthly_growth()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "monthly_growth_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def monthly_growth_view(request):\n    data = get_monthly_growth()\n    return Response(data)\n@api_view(['GET'])\ndef ranked_categories_view(request):\n    data = get_ranked_categories()\n    return Response(data)\n# =========================\n# ✅ PRODUCTS PAGE\n# =========================",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "ranked_categories_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def ranked_categories_view(request):\n    data = get_ranked_categories()\n    return Response(data)\n# =========================\n# ✅ PRODUCTS PAGE\n# =========================\n@api_view(['GET'])\ndef top_products_view(request):\n    data = get_top_products()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "top_products_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def top_products_view(request):\n    data = get_top_products()\n    return Response(data)\n# =========================\n# ✅ REGIONS PAGE\n# =========================\n@api_view(['GET'])\ndef ranked_regions_view(request):\n    data = get_ranked_regions()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "ranked_regions_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def ranked_regions_view(request):\n    data = get_ranked_regions()\n    return Response(data)\n# =========================\n# ✅ ORDERS PAGE\n# =========================\n@api_view(['GET'])\ndef orders_view(request):\n    limit = request.GET.get('limit', 10)\n    data = get_orders(limit=int(limit))",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "orders_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def orders_view(request):\n    limit = request.GET.get('limit', 10)\n    data = get_orders(limit=int(limit))\n    return Response(data)\n@api_view(['GET'])\ndef get_category_performance_view(request):\n    data = get_category_performance()\n    return Response(data)\n@api_view(['GET'])\ndef get_regional_quarter_performance_view(request):",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_category_performance_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def get_category_performance_view(request):\n    data = get_category_performance()\n    return Response(data)\n@api_view(['GET'])\ndef get_regional_quarter_performance_view(request):\n    data = get_regional_quarter_performance()\n    return Response(data)\n@api_view(['GET'])\ndef get_recent_daily_units_view(request):\n    data = get_recent_daily_units()",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_regional_quarter_performance_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def get_regional_quarter_performance_view(request):\n    data = get_regional_quarter_performance()\n    return Response(data)\n@api_view(['GET'])\ndef get_recent_daily_units_view(request):\n    data = get_recent_daily_units()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "get_recent_daily_units_view",
+        "kind": 2,
+        "importPath": "Project_BI.views",
+        "description": "Project_BI.views",
+        "peekOfCode": "def get_recent_daily_units_view(request):\n    data = get_recent_daily_units()\n    return Response(data)",
+        "detail": "Project_BI.views",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Dashboard_BI.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]
